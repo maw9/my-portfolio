@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaung Maw Aung</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="media-queries.css" />
+    <script src="index.js"></script>
+  </head>
+  <body>
+    <div class="hero-section">
+      <div class="container">
+        <nav>
+          <div class="nav-container">
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Education</a></li>
+              <li><a href="#">Experience</a></li>
+              <li><a href="#">Projects</a></li>
+            </ul>
+          </div>
+          <div class="mobile-nav-container">
+            <div class="hamburger-menu">
+              <div class="hamburger" onclick="toggle()">
+                <div></div>
+                <div></div>
+                <div></div>
+              </div>
+              <div class="menu-items">
+                <ul>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Education</a></li>
+                  <li><a href="#">Experience</a></li>
+                  <li><a href="#">Projects</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <div class="hero">
+          <div class="container-fluid">
+            <div class="row">
+              <div class="col-12 col-lg-6 order-2 order-lg-1 info-container">
+                <div>
+                  <h1>Kaung Maw Aung</h1>
+                  <div class="position">
+                    <img src="images/flutter-logo.svg" />
+                    <h3>Flutter Developer</h3>
+                  </div>
+                  <div class="row socials">
+                    <div class="col-12 col-lg-6 p-0">
+                      <div class="outlined-button">
+                        <img src="images/github-logo.png" /><span>GitHub</span>
+                      </div>
+                    </div>
+                    <div class="col-12 col-lg-6 mt-2 mt-lg-0 p-0">
+                      <div class="outlined-button">
+                        <img src="images/facebook-logo.svg" /><span
+                          >Facebook</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6 order-1 order-lg-2 profile-container">
+                <div class="circle-profile"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
